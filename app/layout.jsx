@@ -1,4 +1,5 @@
 import "./globals.css";
+import { TimeMachineScroll } from "../components/TimeMachineScroll";
 
 export const metadata = {
   title: "CreativeBee — The All-in-One Creator Platform",
@@ -17,7 +18,10 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <TimeMachineScroll />
+        {children}
+      </body>
     </html>
   );
 }
